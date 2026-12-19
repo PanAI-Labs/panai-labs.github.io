@@ -1,0 +1,215 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PanAI · Your lab reports, read line by line</title>
+<meta name="claude:search" content="Landing page for PanAI, a research pilot that turns lab reports into one timeline. Light, editorial lab-sheet look with a stylised lab report, a per-test results chart against printed reference ranges, a provenance table and an FAQ.">
+<meta name="description" content="PanAI turns your lab reports into one record you can follow. You confirm every value it reads; it shows each test over time against the range your lab printed.">
+<meta property="og:title" content="PanAI · Your lab reports, read line by line">
+<meta property="og:description" content="Send a lab report in Telegram or on the web, confirm the values, and follow each test over time against the range your lab printed.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#f6f4ef">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="assets/fonts/ibm-plex-serif-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/ibm-plex-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/styles.css">
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="wrap header-row">
+    <a class="brand" href="#top" aria-label="PanAI home">
+      <span class="brand-name">PanAI</span>
+      <span class="brand-form mono">Form 001 · Lab results, in order</span>
+    </a>
+    <nav class="nav" aria-label="Main">
+      <a href="#how">How it works</a>
+      <a href="#trends">Trends</a>
+      <a href="#kept">What we keep</a>
+      <a href="#faq">FAQ</a>
+      <a class="nav-cta" href="#join">Join the pilot</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="hero wrap" id="top">
+    <div class="hero-copy">
+      <p class="eyebrow mono reveal">[ research preview · invite only ]</p>
+      <h1 class="serif reveal">Your lab reports,<br><em>read line by line.</em></h1>
+      <p class="lede reveal">PanAI turns the reports in your drawer into one record you can follow. You confirm every value it reads, and it shows each test over time against the range your lab printed.</p>
+      <div class="actions reveal">
+        <a class="btn btn-primary" href="#join">Request an invite</a>
+        <a class="btn btn-ghost" href="#how">How it works</a>
+      </div>
+    </div>
+
+    <div class="hero-visual" aria-label="Example: a lab report with one line being read" role="img">
+      <div class="report mono" aria-hidden="true">
+        <div class="report-head"><span>LABORATORY REPORT</span><span>p. 2 / 3</span></div>
+        <div class="report-grid" id="report-grid">
+          <span class="th">Test</span><span class="th">Result</span><span class="th">Unit</span><span class="th">Reference</span><span class="th">Flag</span>
+          <span data-row="0">Haemoglobin</span><span data-row="0">13.9</span><span data-row="0">g/dL</span><span data-row="0">12.0–15.5</span><span data-row="0"></span>
+          <span data-row="1" class="on">Ferritin</span><span data-row="1" class="on">11.2</span><span data-row="1" class="on">ng/mL</span><span data-row="1" class="on">13–150</span><span data-row="1" class="on flag">L</span>
+          <span data-row="2">TSH</span><span data-row="2">2.10</span><span data-row="2">mIU/L</span><span data-row="2">0.4–4.0</span><span data-row="2"></span>
+          <span data-row="3">Vitamin D</span><span data-row="3">34</span><span data-row="3">ng/mL</span><span data-row="3">30–100</span><span data-row="3"></span>
+          <span data-row="4">Glucose</span><span data-row="4">5.1</span><span data-row="4">mmol/L</span><span data-row="4">3.9–5.8</span><span data-row="4"></span>
+        </div>
+        <div class="scan"></div>
+      </div>
+      <div class="lift" aria-hidden="true">
+        <div class="lift-label mono">EXTRACTED · NEEDS YOUR OK</div>
+        <div class="lift-value" id="lift-value">Ferritin 11.2 ng/mL</div>
+        <div class="lift-meta" id="lift-meta">Range 13–150 · flag L · page 2</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="channels" aria-label="Where PanAI works">
+    <div class="wrap channels-row mono">
+      <span>Telegram bot</span><span>Telegram Mini App</span><span>Web app</span><span>PDF &amp; photo uploads</span><span>Export or delete anytime</span>
+    </div>
+  </section>
+
+  <section class="how" id="how">
+    <div class="wrap">
+      <h2 class="serif section-title reveal">Three steps. You stay in charge of every number.</h2>
+      <ol class="steps">
+        <li class="reveal">
+          <span class="sect mono">§1</span>
+          <h3 class="serif">Send the report</h3>
+          <p>In the Telegram bot, the Mini App or the web app, as a PDF or a photo. The original is stored once and never changed.</p>
+        </li>
+        <li class="reveal">
+          <span class="sect mono">§2</span>
+          <h3 class="serif">Confirm each line</h3>
+          <p>Every value sits beside the text it was read from. Confirm, correct or reject it. Every edit is logged.</p>
+        </li>
+        <li class="reveal">
+          <span class="sect mono">§3</span>
+          <h3 class="serif">Follow each test</h3>
+          <p>One chart per test, across labs and years, drawn against each lab’s own printed range.</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="trends wrap" id="trends">
+    <div class="trends-copy reveal">
+      <p class="eyebrow mono">Trends</p>
+      <h2 class="serif section-title">Every result you’ve had, on one page.</h2>
+      <p>Each test gets its own chart, with each lab’s printed reference range drawn behind its results. Tap any point to open the page it came from.</p>
+      <p class="muted">There are no trend lines, no forecasts and no “better” or “worse” labels. A point is marked only when the lab printed an H or L flag next to it.</p>
+    </div>
+    <figure class="chart-card reveal">
+      <figcaption class="chart-head mono"><span>FERRITIN · ng/mL</span><span>6 results · 3 labs</span></figcaption>
+      <svg viewBox="0 0 560 240" role="img" aria-label="Example chart: six ferritin results from three labs, plotted as points over each lab's shaded reference range. One result is marked L.">
+        <g class="band">
+          <rect x="20" y="70" width="170" height="110"></rect>
+          <rect x="200" y="60" width="170" height="120"></rect>
+          <rect x="380" y="70" width="160" height="110"></rect>
+        </g>
+        <g class="axis mono">
+          <line x1="20" y1="210" x2="540" y2="210"></line>
+          <text x="20" y="232">2022</text><text x="200" y="232">2023</text><text x="380" y="232">2024</text><text x="520" y="232">2025</text>
+          <text x="30" y="62">Lab A</text><text x="210" y="52">Lab B</text><text x="390" y="62">Lab C</text>
+        </g>
+        <g class="pts">
+          <circle cx="60" cy="120" r="7"></circle>
+          <circle cx="150" cy="138" r="7"></circle>
+          <circle class="flagged" cx="250" cy="194" r="8"></circle>
+          <circle cx="330" cy="150" r="7"></circle>
+          <circle cx="430" cy="112" r="7"></circle>
+          <circle cx="510" cy="98" r="7"></circle>
+        </g>
+        <text class="flag-label mono" x="264" y="198">L · as printed</text>
+      </svg>
+      <div class="quote mono">“Ferritin 11.2 ng/mL (13–150) L”<br><span class="muted">Report_2023-03.pdf · page 2 · confirmed by you</span></div>
+    </figure>
+  </section>
+
+  <section class="kept" id="kept">
+    <div class="wrap">
+      <div class="kept-head reveal">
+        <h2 class="serif section-title">Nothing reworded. Nothing guessed.</h2>
+        <p>Every value carries where it came from. Units are converted only by published rules. Otherwise a series is shown as printed, and split by unit.</p>
+      </div>
+      <div class="table-scroll reveal">
+        <table>
+          <thead><tr><th scope="col">As printed</th><th scope="col">Source</th><th scope="col">Read by</th><th scope="col">Status</th></tr></thead>
+          <tbody>
+            <tr><td>Ferritin 11.2 ng/mL (13–150) L</td><td>Report_2023-03.pdf, p. 2</td><td>Model and version, confidence</td><td class="accent">Confirmed by you</td></tr>
+            <tr><td>TSH 2.10 mIU/L (0.4–4.0)</td><td>Scan_2024-11.jpg, p. 1</td><td>Model and version, confidence</td><td>Corrected by you</td></tr>
+            <tr><td>Glucose 92 mg/dL (70–105)</td><td>Report_2022-06.pdf, p. 1</td><td>Model and version, confidence</td><td>Rejected by you</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="table-note muted">Example values. Every change goes into an edit history next to the original.</p>
+    </div>
+  </section>
+
+  <section class="limits" aria-labelledby="limits-title">
+    <div class="wrap">
+    <h2 class="serif section-title reveal" id="limits-title">What PanAI won’t do, on purpose.</h2>
+    <ul class="limits-grid">
+      <li class="reveal"><h3>No diagnosis</h3><p>No risk scores, no advice, no interpretation. Reading your results with you is your doctor’s job.</p></li>
+      <li class="reveal"><h3>No rewriting</h3><p>Names, values, units, ranges and flags stay exactly as the lab printed them.</p></li>
+      <li class="reveal"><h3>No silent edits</h3><p>Originals are never overwritten, and every change is recorded.</p></li>
+      <li class="reveal"><h3>No lock-in</h3><p>Export everything, or delete it all, from any of the three channels.</p></li>
+    </ul>
+    </div>
+  </section>
+
+  <section class="faq" id="faq">
+    <div class="wrap faq-wrap">
+      <h2 class="serif section-title reveal">Questions</h2>
+      <div class="faq-list">
+        <details class="reveal">
+          <summary>Is PanAI a medical device?</summary>
+          <p>No. PanAI is a research project. It shows the values your lab printed, in order. It does not diagnose, advise or tell you what a result means.</p>
+        </details>
+        <details class="reveal">
+          <summary>Who can use it right now?</summary>
+          <p>A small group of invited people during the pilot. If you have several lab reports from different years, we’d love to hear from you.</p>
+        </details>
+        <details class="reveal">
+          <summary>How are the values read?</summary>
+          <p>An AI model reads each page and quotes the line every value came from. Nothing enters your timeline until you confirm it, and the model and version are kept with each value.</p>
+        </details>
+        <details class="reveal">
+          <summary>Can I take my data out, or delete it?</summary>
+          <p>Yes. Export or delete everything at any time, from the bot, the Mini App or the web app.</p>
+        </details>
+        <details class="reveal">
+          <summary>Which languages does it support?</summary>
+          <p>English and Russian during the pilot.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section class="join" id="join">
+    <div class="wrap">
+      <div class="join-row">
+        <h2 class="serif">Bring the drawer of reports.<br><em>We’ll keep them in order.</em></h2>
+        <!-- TODO: point this at the real invite link (form, email or Telegram bot) -->
+        <a class="btn btn-light" href="#join" id="invite-link">Request an invite</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-row">
+    <span>© 2026 PanAI Labs · Research project, invite only</span>
+    <span>Descriptive only: PanAI does not diagnose or give medical advice.</span>
+  </div>
+</footer>
+
+<script src="assets/main.js" defer></script>
+</body>
+</html>
